@@ -1,6 +1,6 @@
 # Platinum Puff landing page
 
-Single-page, dependency-free landing page for https://platinumpuff.shop with a 21+ age gate and the Meta Pixel (4734952790114806). Clicks on buttons are sent to the Pixel as `ShopClick` events, and product clicks as `ViewContent`.
+Simple dark black and red landing page with customer ratings, an adults-only notice and the Meta Pixel (4734952790114806). Button clicks are sent to the Pixel as `ShopClick` events.
 
 ![Desktop](screenshots/desktop.png)
 
