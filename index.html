@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060405'/%3E%3Cpath d='M9 24V8h3l8 11V8h3v16h-3L12 13v11z' fill='%23ff2d3f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -32,7 +32,7 @@ src="https://www.facebook.com/tr?id=4734952790114806&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 <style>
-:root{--bg:#060405;--red:#ff2d3f;--red2:#ff6b78;--deep:#b0121f;--ink:#f7f3f3;--soft:#b3a9aa;--mute:#6e6465;--glass:rgba(255,255,255,.045);--edge:rgba(255,255,255,.12);--display:"Syne",system-ui,sans-serif}
+:root{--bg:#060405;--red:#ff2d3f;--red2:#ff6b78;--deep:#b0121f;--ink:#f7f3f3;--soft:#b3a9aa;--mute:#6e6465;--glass:rgba(255,255,255,.045);--edge:rgba(255,255,255,.12);--display:"Inter",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--bg)}
 body{background:transparent;color:var(--ink);font:300 17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh}
@@ -48,10 +48,10 @@ a{color:inherit;text-decoration:none}
 .wrap{width:min(1240px,90vw);margin:0 auto}
 
 /* nav */
-.nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;width:min(1100px,92vw);display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 26px;border:1px solid var(--edge);border-radius:18px;background:rgba(14,8,9,.55);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%)}
-.mark{font:800 17px var(--display);letter-spacing:.28em;text-transform:uppercase;white-space:nowrap}
+.nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;width:min(1100px,92vw);display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border:1px solid var(--edge);border-radius:16px;background:rgba(14,8,9,.55);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%)}
+.mark{font:800 16px var(--display);letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
 .mark b{color:var(--red);font-weight:800}
-.nav .tag{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center;gap:10px;margin-right:18px}
+.nav .tag{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center;gap:10px;margin-right:12px;font-weight:500}
 .nav .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red)}
 .nav .right{display:flex;align-items:center}
 
@@ -68,11 +68,11 @@ a{color:inherit;text-decoration:none}
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:150px 0 90px;position:relative}
 .eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--red2);margin-bottom:30px}
 .eyebrow::before{content:"";width:56px;height:1px;background:linear-gradient(90deg,transparent,var(--red))}
-h1.big{font:800 clamp(56px,19vw,300px)/.82 var(--display);letter-spacing:-.055em;text-transform:uppercase}
+h1.big{font:800 clamp(60px,17.5vw,270px)/.88 var(--display);letter-spacing:-.055em;text-transform:uppercase}
 h1.big span{display:block}
-h1.big .a{background:linear-gradient(180deg,#fff 10%,#d8cfd0 55%,#7d7172);-webkit-background-clip:text;background-clip:text;color:transparent}
-h1.big .b{color:transparent;-webkit-text-stroke:2px var(--red);text-shadow:0 0 60px rgba(255,45,63,.45);font-size:.56em;letter-spacing:-.04em;margin-top:.12em}
-.sub{margin:44px 0 46px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;font:600 clamp(18px,2.4vw,28px) var(--display);letter-spacing:.02em}
+h1.big .a{color:#fff}
+h1.big .b{color:var(--red);text-shadow:0 0 80px rgba(255,45,63,.45)}
+.sub{margin:44px 0 46px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;font:600 clamp(18px,2.2vw,26px) var(--display);letter-spacing:-.01em}
 .sub i{font-style:normal;color:var(--red)}
 .heroRow{display:flex;align-items:center;gap:34px;flex-wrap:wrap}
 .rate{display:flex;align-items:center;gap:16px;padding:14px 22px;border:1px solid var(--edge);border-radius:14px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:13.5px;color:var(--soft)}
@@ -84,15 +84,15 @@ h1.big .b{color:transparent;-webkit-text-stroke:2px var(--red);text-shadow:0 0 6
 
 /* marquee */
 .marq{overflow:hidden;border-block:1px solid var(--edge);background:rgba(6,4,5,.5);backdrop-filter:blur(10px);padding:26px 0}
-.marq .t{display:flex;width:max-content;animation:m 32s linear infinite;font:800 clamp(44px,6.4vw,92px)/1 var(--display);text-transform:uppercase;letter-spacing:-.03em;white-space:nowrap}
-.marq span{padding:0 34px;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.5)}
-.marq span:nth-child(even){color:var(--red);-webkit-text-stroke:0}
+.marq .t{display:flex;width:max-content;animation:m 32s linear infinite;font:800 clamp(40px,6vw,84px)/1 var(--display);text-transform:uppercase;letter-spacing:-.04em;white-space:nowrap}
+.marq span{padding:0 34px;color:#fff}
+.marq span:nth-child(even){color:var(--red)}
 @keyframes m{to{transform:translateX(-50%)}}
 
 /* sections */
 section{padding:140px 0}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:64px}
-.head h2{font:800 clamp(30px,9.4vw,104px)/.92 var(--display);letter-spacing:-.045em;text-transform:uppercase;max-width:10ch}
+.head h2{font:800 clamp(34px,8vw,100px)/.95 var(--display);letter-spacing:-.045em;text-transform:uppercase;max-width:10ch}
 .head h2 em{font-style:normal;color:var(--red)}
 .head p{max-width:300px;color:var(--soft);font-size:15px}
 
@@ -101,12 +101,12 @@ section{padding:140px 0}
 .rev{position:relative;padding:48px 44px;border:1px solid var(--edge);border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);display:flex;flex-direction:column;gap:34px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s;transform-style:preserve-3d}
 .rev:hover{border-color:rgba(255,45,63,.55)}
 .rev::before{content:"“";position:absolute;top:-30px;right:26px;font:800 240px/1 var(--display);color:rgba(255,45,63,.12)}
-.rev p{font:600 clamp(24px,2.7vw,36px)/1.25 var(--display);letter-spacing:-.02em;position:relative}
+.rev p{font:600 clamp(22px,2.5vw,32px)/1.3 var(--display);letter-spacing:-.02em;position:relative}
 .who{display:flex;align-items:center;gap:16px;margin-top:auto}
 .av{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font:700 16px var(--display);background:linear-gradient(135deg,var(--red),var(--deep))}
 .who b{display:block;font-weight:500;font-size:16px}.who small{color:var(--mute);font-size:13px}
 .col{display:grid;gap:20px}
-.rev.small p{font-size:clamp(20px,2.1vw,27px)}
+.rev.small p{font-size:clamp(19px,1.9vw,24px)}
 
 /* promise tiles */
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -118,9 +118,9 @@ section{padding:140px 0}
 
 /* final */
 .final{text-align:center;padding:160px 0 150px}
-.final h2{font:800 clamp(36px,11vw,190px)/.86 var(--display);letter-spacing:-.055em;text-transform:uppercase;margin-bottom:56px}
-.final h2 span{display:block;background:linear-gradient(180deg,#fff 10%,#9a8e90);-webkit-background-clip:text;background-clip:text;color:transparent}
-.final h2 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--red);text-shadow:0 0 70px rgba(255,45,63,.5)}
+.final h2{font:800 clamp(44px,12vw,180px)/.92 var(--display);letter-spacing:-.05em;text-transform:uppercase;margin-bottom:56px}
+.final h2 span{display:block;color:#fff}
+.final h2 em{font-style:normal;color:var(--red);text-shadow:0 0 80px rgba(255,45,63,.45)}
 
 footer{border-top:1px solid var(--edge);padding:30px 0 44px;background:rgba(6,4,5,.65);backdrop-filter:blur(12px);color:var(--mute);font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
@@ -132,7 +132,7 @@ footer a:hover{color:#fff}
 #gate.on{display:grid}
 .box{width:min(480px,100%);padding:56px 44px 48px;text-align:center;border:1px solid var(--edge);border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));box-shadow:0 60px 140px -30px rgba(255,45,63,.45)}
 .box .mark{display:block;margin-bottom:34px;font-size:15px}
-.box h2{font:800 54px/.95 var(--display);letter-spacing:-.04em;text-transform:uppercase;margin-bottom:16px}
+.box h2{font:800 52px/1 var(--display);letter-spacing:-.045em;text-transform:uppercase;margin-bottom:16px}
 .box p{color:var(--soft);font-size:15px;margin-bottom:34px}
 .box .btn{width:100%;justify-content:center}
 .box a.no{display:inline-block;margin-top:24px;color:var(--mute);font-size:11px;letter-spacing:.26em;text-transform:uppercase}
@@ -142,9 +142,8 @@ footer a:hover{color:#fff}
 .rv.in{opacity:1;transform:none}
 
 @media (max-width:900px){
-  .nav .tag{display:none}.nav{padding:10px 10px 10px 20px}
+  .nav{padding:16px 20px}.nav .tag{letter-spacing:.2em;font-size:10px;margin-right:0}
   .hero{padding:130px 0 100px}
-  h1.big .b{-webkit-text-stroke-width:1.5px}
   .revs{grid-template-columns:1fr}
   .tiles{grid-template-columns:1fr 1fr}
   section{padding:90px 0}.final{padding:100px 0}
@@ -172,7 +171,7 @@ footer a:hover{color:#fff}
 
 <div class="nav">
   <a href="#" class="mark">Noir <b>Reserve</b></a>
-  <div class="right"><span class="tag">Adults only</span><a class="btn sm" data-cta="nav" href="https://platinumpuff.shop/shop">Enter</a></div>
+  <div class="right"><span class="tag">Adults only</span></div>
 </div>
 
 <main>
@@ -184,7 +183,6 @@ footer a:hover{color:#fff}
       <a class="btn" data-cta="hero" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h19M14 1l5 5-5 5"/></svg></a>
       <div class="rate"><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span><div><b>Five-star reviews</b>from verified customers</div></div>
     </div>
-    <div class="scroll">Scroll</div>
   </header>
 
   <div class="marq" aria-hidden="true"><div class="t">
