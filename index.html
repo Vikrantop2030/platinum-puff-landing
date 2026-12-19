@@ -3,16 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Platinum Puff — Premium Hemp, Done Right</title>
-<meta name="description" content="Premium lab-tested hemp with clear dosing and discreet delivery across the USA. For adults only.">
-<meta property="og:title" content="Platinum Puff — Premium Hemp, Done Right">
-<meta property="og:description" content="Lab-tested. Clearly dosed. Discreet delivery. For adults only.">
-<meta property="og:image" content="https://platinumpuff.shop/og-cover.png">
-<meta name="theme-color" content="#050505">
-<link rel="icon" href="https://platinumpuff.shop/icon.svg" type="image/svg+xml">
+<title>Noir Reserve — Refined Hemp, Lab-Tested</title>
+<meta name="description" content="Lab-tested hemp with clear dosing and discreet delivery across the USA. For adults only.">
+<meta property="og:title" content="Noir Reserve — Refined Hemp">
+<meta property="og:description" content="Lab-tested. Clearly dosed. Discreetly delivered. For adults only.">
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b3121e'/%3E%3Cpath d='M9 24V8h3l8 11V8h3v16h-3L12 13v11z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -33,65 +32,98 @@ src="https://www.facebook.com/tr?id=4734952790114806&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 <style>
-:root{--red:#e5222f;--red2:#ff4d58;--ink:#f6f6f7;--soft:#a3a3ad;--line:rgba(255,255,255,.09)}
+:root{--bg:#070707;--red:#c1121f;--red2:#e63946;--ink:#efeeec;--soft:#97958f;--mute:#5f5d58;--line:rgba(255,255,255,.12);--serif:"Bodoni Moda",Didot,Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#050505;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;overflow-x:hidden;position:relative}
+html{scroll-behavior:smooth}
+h1,h2,h3,.mark,.q p,.pillar b,.pillar i{font-optical-sizing:none;font-variation-settings:'opsz' 18}
+body{background:var(--bg);color:var(--ink);font:15.5px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(193,18,31,.16),transparent 42%)}
 a{color:inherit;text-decoration:none}
-h1,h2{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em;line-height:1.05}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.caps{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:500}
 
-/* red glow */
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 520px at 50% -8%,rgba(229,34,47,.45),transparent 70%),radial-gradient(500px 400px at 100% 100%,rgba(229,34,47,.18),transparent 70%)}
+/* top */
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.mark{font:500 20px var(--serif);letter-spacing:.34em;text-transform:uppercase}
+.mark b{color:var(--red2);font-weight:500}
+.top .caps{color:var(--soft)}
 
-.wrap{width:min(1040px,92vw);margin:0 auto}
-nav{display:flex;align-items:center;justify-content:center;padding:24px 0}
-.brand{display:flex;align-items:center;gap:12px;font:700 21px Fraunces,serif}
-.brand i{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--red2),#8f101c);display:grid;place-items:center;font:700 21px Georgia,serif;font-style:normal;box-shadow:0 6px 24px -4px rgba(229,34,47,.7)}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 30px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s;background:linear-gradient(135deg,var(--red2),var(--red) 55%,#b3141f);color:#fff;box-shadow:0 10px 36px -8px rgba(229,34,47,.75)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 16px 46px -8px rgba(229,34,47,.9)}
-.btn.sm{padding:10px 22px;font-size:14px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:14px;padding:18px 34px;background:var(--red);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--red);cursor:pointer;transition:background .3s,color .3s,gap .3s}
+.btn:hover{background:transparent;color:#fff;gap:22px}
+.btn svg{width:18px;height:10px}
 
 /* hero */
-.hero{text-align:center;padding:90px 0 70px}
-.tag{display:inline-block;padding:7px 16px;border:1px solid rgba(229,34,47,.5);background:rgba(229,34,47,.1);border-radius:999px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--red2);font-weight:600}
-.hero h1{font-size:clamp(46px,9vw,108px);margin:28px 0 22px}
-.hero h1 span{color:var(--red2);font-style:italic}
-.hero p{color:var(--soft);font-size:clamp(17px,2vw,20px);max-width:540px;margin:0 auto 36px}
+.hero{padding:130px 0 120px;display:grid;grid-template-columns:1fr;position:relative}
+.hero .caps{color:var(--red2);display:flex;align-items:center;gap:16px;margin-bottom:34px}
+.hero .caps::before{content:"";width:44px;height:1px;background:var(--red2)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(60px,11.5vw,160px);line-height:.95;letter-spacing:-.03em;margin-bottom:44px}
+.hero h1 em{font-style:normal;color:var(--red2)}
+.lead{max-width:430px;color:var(--soft);font-size:17px;margin-bottom:46px}
+.row{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--soft);letter-spacing:.04em}
+.stars{display:flex;gap:3px}
+.stars svg{width:14px;height:14px;fill:var(--red2)}
 
-/* ratings */
-.rating{display:inline-flex;align-items:center;gap:14px;margin-top:34px;padding:12px 22px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);font-size:14.5px;color:var(--soft)}
-.stars{color:#fbbf24;letter-spacing:3px;font-size:18px}
-.rating b{color:var(--ink)}
+/* reviews */
+.reviews{border-top:1px solid var(--line);padding:100px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:60px;flex-wrap:wrap}
+.sec-head h2{font:500 clamp(34px,4.6vw,60px)/1.05 var(--serif);letter-spacing:-.02em;max-width:560px}
+.sec-head .caps{color:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.q{padding:42px 38px 44px 0;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
+.q+.q{padding-left:38px}.q:last-child{border-right:0;padding-right:0}
+.q p{font:400 23px/1.4 var(--serif);letter-spacing:-.01em}
+.q .who{margin-top:auto;display:flex;flex-direction:column;gap:2px;font-size:13px}
+.q .who b{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+.q .who span{color:var(--mute)}
 
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:90px}
-.rev{border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,#141417,#0b0b0d);padding:28px;display:flex;flex-direction:column;gap:18px;transition:transform .3s,border-color .3s}
-.rev:hover{transform:translateY(-5px);border-color:rgba(229,34,47,.55)}
-.rev p{font:600 19px/1.45 Fraunces,serif}
-.who{margin-top:auto;font-size:14px}.who b{display:block}.who span{color:#7c7c87}
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pillar{padding:46px 30px 50px 0;border-right:1px solid var(--line)}
+.pillar+.pillar{padding-left:30px}.pillar:last-child{border-right:0}
+.pillar i{display:block;font:400 15px var(--serif);font-style:normal;color:var(--red2);letter-spacing:.1em;margin-bottom:34px}
+.pillar b{font:400 24px var(--serif);display:block;margin-bottom:8px}
+.pillar span{color:var(--soft);font-size:14px;display:block;max-width:220px}
 
-.perks{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 34px;padding:26px 0;border-block:1px solid var(--line);color:var(--soft);font-size:14.5px}
-.perks span::before{content:"✦";color:var(--red2);margin-right:10px}
+/* final */
+.final{padding:130px 0 120px;text-align:center}
+.final h2{font:500 clamp(42px,7.4vw,108px)/1 var(--serif);letter-spacing:-.03em;margin-bottom:48px}
+.final h2 em{font-style:normal;color:var(--red2)}
 
-.final{text-align:center;padding:90px 0 70px}
-.final h2{font-size:clamp(34px,6vw,64px);margin-bottom:28px}
-.final h2 span{color:var(--red2);font-style:italic}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mute);font-size:12px;line-height:1.8}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer p{max-width:640px}
+footer nav{display:flex;gap:26px;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+footer nav a:hover{color:#fff}
 
-footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;color:#6b6b76;font-size:12.5px;line-height:1.7}
-footer a{color:var(--soft);margin:0 10px}footer a:hover{color:#fff}
-footer p{max-width:720px;margin:14px auto 0}
-
-/* adults gate */
-#gate{position:fixed;inset:0;z-index:99;display:none;place-items:center;padding:20px;background:rgba(3,3,3,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+/* gate */
+#gate{position:fixed;inset:0;z-index:99;display:none;place-items:center;padding:20px;background:rgba(5,5,5,.96)}
 #gate.on{display:grid}
-.box{width:min(420px,100%);text-align:center;border:1px solid var(--line);border-radius:26px;background:linear-gradient(160deg,#17171b,#0a0a0c);padding:40px 32px;box-shadow:0 50px 120px -30px rgba(229,34,47,.45)}
-.box .brand{justify-content:center;margin-bottom:22px}
-.box h2{font-size:32px;margin-bottom:10px}
-.box p{color:var(--soft);font-size:15px;margin-bottom:26px}
-.box .btn{width:100%}
-.box a.no{display:block;margin-top:14px;color:#777;font-size:13.5px}
+.box{width:min(460px,100%);border:1px solid var(--line);background:#0b0b0b;padding:54px 42px;text-align:center}
+.box .mark{font-size:16px;margin-bottom:38px;display:block}
+.box h2{font:400 40px/1.05 var(--serif);margin-bottom:14px}
+.box p{color:var(--soft);font-size:14.5px;margin-bottom:34px}
+.box .btn{width:100%;justify-content:center}
+.box a.no{display:inline-block;margin-top:22px;color:var(--mute);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.box a.no:hover{color:#fff}
 
-.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
 .rv.in{opacity:1;transform:none}
-@media (max-width:760px){.reviews{grid-template-columns:1fr}.hero{padding:60px 0 50px}.rating{flex-direction:column;gap:6px;border-radius:22px}}
+
+@media (max-width:860px){
+  .hero{padding:80px 0 80px}
+  .cols{grid-template-columns:1fr}
+  .q,.q+.q{padding:34px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .q:last-child{border-bottom:0}
+  .pillars{grid-template-columns:1fr 1fr}
+  .pillar,.pillar+.pillar{padding:34px 20px 36px 0;border-bottom:1px solid var(--line)}
+  .pillar:nth-child(2n){border-right:0;padding-left:24px}
+  .pillar:nth-child(n+3){border-bottom:0}
+  .reviews{padding:70px 0}.final{padding:90px 0}
+  header.top .caps{display:none}header.top .wrap{justify-content:center}
+}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
@@ -99,50 +131,65 @@ footer p{max-width:720px;margin:14px auto 0}
 
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
   <div class="box">
-    <div class="brand"><i>P</i>Platinum Puff</div>
-    <h2 id="gt">Adults only</h2>
-    <p>This site is for adults. Please confirm you're an adult to continue.</p>
-    <button class="btn" id="yes">I'm an adult — enter</button>
+    <span class="mark">Noir <b>Reserve</b></span>
+    <h2 id="gt">Adults only.</h2>
+    <p>This site is intended for adults. Please confirm to continue.</p>
+    <button class="btn" id="yes">I am an adult</button><br>
     <a class="no" href="https://www.google.com">Leave</a>
   </div>
 </div>
 
-<div class="wrap">
-  <nav>
-    <a href="#" class="brand"><i>P</i>Platinum Puff</a>
-  </nav>
-
-  <header class="hero">
-    <span class="tag rv">For adults only</span>
-    <h1 class="rv">Premium hemp,<br><span>done right.</span></h1>
-    <p class="rv">Lab-tested, clearly dosed and delivered discreetly to your door.</p>
-    <a class="btn rv" data-cta="hero" href="https://platinumpuff.shop/shop">Shop Platinum Puff</a><br>
-    <div class="rating rv"><span class="stars">★★★★★</span><span><b>Loved by verified customers</b> · see what they say below</span></div>
-  </header>
-
-  <div class="reviews">
-    <div class="rev rv"><span class="stars">★★★★★</span><p>“The lab report card in the box was a nice touch. Everything arrived sealed and discreet.”</p><div class="who"><b>Megan R.</b><span>Verified customer · Austin, TX</span></div></div>
-    <div class="rev rv"><span class="stars">★★★★★</span><p>“Clear dosing, fast delivery and support actually answered when I asked about a return.”</p><div class="who"><b>Marcus T.</b><span>Verified customer · Denver, CO</span></div></div>
-    <div class="rev rv"><span class="stars">★★★★★</span><p>“The THCA cart is smooth and the packaging is genuinely plain. Exactly what I wanted.”</p><div class="who"><b>Alicia V.</b><span>Verified customer · Portland, OR</span></div></div>
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="mark">Noir <b>Reserve</b></a>
+    <span class="caps">For adults only</span>
   </div>
+</header>
 
-  <div class="perks rv"><span>Lab tested</span><span>Clear dosing</span><span>Discreet packaging</span><span>Tracked delivery</span></div>
-
-  <section class="final">
-    <h2 class="rv">See why they <span>come back.</span></h2>
-    <a class="btn rv" data-cta="final" href="https://platinumpuff.shop/shop">Shop now</a>
+<main class="wrap">
+  <section class="hero">
+    <span class="caps rv">Lab-tested hemp</span>
+    <h1 class="rv">Hemp,<br><em>refined.</em></h1>
+    <p class="lead rv">Clearly dosed, independently tested and delivered in plain packaging. Nothing hidden, nothing to guess.</p>
+    <div class="row rv">
+      <a class="btn" data-cta="hero" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a>
+      <div class="score"><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span>Five-star reviews from verified customers</div>
+    </div>
   </section>
 
-  <footer>
-    <a href="https://platinumpuff.shop/pages/terms">Terms</a><a href="https://platinumpuff.shop/pages/privacy">Privacy</a><a href="https://platinumpuff.shop/pages/age-policy">Age policy</a><a href="https://platinumpuff.shop/contact">Contact</a>
-    <p>© <span id="yr"></span> Platinum Puff. For adults only. These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure or prevent any disease. Keep out of reach of children and pets.</p>
-  </footer>
-</div>
+  <section class="reviews">
+    <div class="sec-head rv"><h2>In their words.</h2><span class="caps">Verified customers</span></div>
+    <div class="cols">
+      <div class="q rv"><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p>“The lab report card in the box was a nice touch. Everything arrived sealed and discreet.”</p><div class="who"><b>Megan R.</b><span>Austin, TX</span></div></div>
+      <div class="q rv"><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p>“Clear dosing, fast delivery and support actually answered when I asked about a return.”</p><div class="who"><b>Marcus T.</b><span>Denver, CO</span></div></div>
+      <div class="q rv"><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p>“The THCA cart is smooth and the packaging is genuinely plain. Exactly what I wanted.”</p><div class="who"><b>Alicia V.</b><span>Portland, OR</span></div></div>
+    </div>
+  </section>
+
+  <section class="pillars rv">
+    <div class="pillar"><i>01</i><b>Lab tested</b><span>Independent testing on every batch.</span></div>
+    <div class="pillar"><i>02</i><b>Clear dosing</b><span>Honest potency, listed plainly.</span></div>
+    <div class="pillar"><i>03</i><b>Discreet</b><span>Plain, unmarked packaging.</span></div>
+    <div class="pillar"><i>04</i><b>Tracked</b><span>Follow every order to your door.</span></div>
+  </section>
+
+  <section class="final">
+    <h2 class="rv">Experience the <em>difference.</em></h2>
+    <a class="btn rv" data-cta="final" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="yr"></span> Noir Reserve. For adults only. These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure or prevent any disease. Keep out of reach of children and pets.</p>
+    <nav><a href="https://platinumpuff.shop/pages/terms">Terms</a><a href="https://platinumpuff.shop/pages/privacy">Privacy</a><a href="https://platinumpuff.shop/contact">Contact</a></nav>
+  </div>
+</footer>
 
 <script>
 const gate=document.getElementById('gate');
-try{if(localStorage.getItem('pp_adult')!=='1'){gate.classList.add('on');document.body.style.overflow='hidden'}}catch(e){}
-document.getElementById('yes').onclick=()=>{try{localStorage.setItem('pp_adult','1')}catch(e){};gate.classList.remove('on');document.body.style.overflow=''};
+try{if(localStorage.getItem('nr_adult')!=='1'){gate.classList.add('on');document.body.style.overflow='hidden'}}catch(e){}
+document.getElementById('yes').onclick=()=>{try{localStorage.setItem('nr_adult','1')}catch(e){};gate.classList.remove('on');document.body.style.overflow=''};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-cta]');if(a&&typeof fbq==='function')fbq('trackCustom','ShopClick',{button:a.dataset.cta})});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});

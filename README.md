@@ -1,8 +1,5 @@
-# Platinum Puff landing page
+# Noir Reserve landing page
 
-Simple dark black and red landing page with customer ratings, an adults-only notice and the Meta Pixel (4734952790114806). Button clicks are sent to the Pixel as `ShopClick` events.
+Simple dark black and crimson landing page with customer reviews, an adults-only notice and the Meta Pixel. Button clicks are sent to the Pixel as `ShopClick` events.
 
 ![Desktop](screenshots/desktop.png)
-
-## Deploy on Vercel
-Import the repo at https://vercel.com/new (Framework: Other, no build command) and click Deploy.
