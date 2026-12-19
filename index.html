@@ -2,16 +2,16 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noir Reserve — Refined Hemp, Lab-Tested</title>
-<meta name="description" content="Lab-tested hemp with clear dosing and discreet delivery across the USA. For adults only.">
-<meta property="og:title" content="Noir Reserve — Refined Hemp">
-<meta property="og:description" content="Lab-tested. Clearly dosed. Discreetly delivered. For adults only.">
-<meta name="theme-color" content="#070707">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b3121e'/%3E%3Cpath d='M9 24V8h3l8 11V8h3v16h-3L12 13v11z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noir Reserve — Premium. Private. Delivered.</title>
+<meta name="description" content="Noir Reserve. Premium quality, plain packaging, tracked delivery. For adults only.">
+<meta property="og:title" content="Noir Reserve">
+<meta property="og:description" content="Premium. Private. Delivered. For adults only.">
+<meta name="theme-color" content="#060405">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060405'/%3E%3Cpath d='M9 24V8h3l8 11V8h3v16h-3L12 13v11z' fill='%23ff2d3f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -32,167 +32,281 @@ src="https://www.facebook.com/tr?id=4734952790114806&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 <style>
-:root{--bg:#070707;--red:#c1121f;--red2:#e63946;--ink:#efeeec;--soft:#97958f;--mute:#5f5d58;--line:rgba(255,255,255,.12);--serif:"Bodoni Moda",Didot,Georgia,serif}
+:root{--bg:#060405;--red:#ff2d3f;--red2:#ff6b78;--deep:#b0121f;--ink:#f7f3f3;--soft:#b3a9aa;--mute:#6e6465;--glass:rgba(255,255,255,.045);--edge:rgba(255,255,255,.12);--display:"Syne",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-h1,h2,h3,.mark,.q p,.pillar b,.pillar i{font-optical-sizing:none;font-variation-settings:'opsz' 18}
-body{background:var(--bg);color:var(--ink);font:15.5px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(193,18,31,.16),transparent 42%)}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:transparent;color:var(--ink);font:300 17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,90vw);margin:0 auto}
-.caps{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:500}
+::selection{background:var(--red);color:#fff}
 
-/* top */
-header.top{border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
-.mark{font:500 20px var(--serif);letter-spacing:.34em;text-transform:uppercase}
-.mark b{color:var(--red2);font-weight:500}
-.top .caps{color:var(--soft)}
+/* shader background */
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-2;display:block;background:radial-gradient(900px 600px at 50% 0%,#3a0a10,#060405 70%)}
+.vignette{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 35%,rgba(6,4,5,.75) 100%)}
+.grain{position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(0,0)}}
+
+.wrap{width:min(1240px,90vw);margin:0 auto}
+
+/* nav */
+.nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;width:min(1100px,92vw);display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 26px;border:1px solid var(--edge);border-radius:18px;background:rgba(14,8,9,.55);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%)}
+.mark{font:800 17px var(--display);letter-spacing:.28em;text-transform:uppercase;white-space:nowrap}
+.mark b{color:var(--red);font-weight:800}
+.nav .tag{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center;gap:10px;margin-right:18px}
+.nav .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red)}
+.nav .right{display:flex;align-items:center}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;gap:14px;padding:18px 34px;background:var(--red);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--red);cursor:pointer;transition:background .3s,color .3s,gap .3s}
-.btn:hover{background:transparent;color:#fff;gap:22px}
-.btn svg{width:18px;height:10px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:16px;padding:19px 36px;border-radius:14px;font:600 13px Inter;letter-spacing:.2em;text-transform:uppercase;color:#fff;border:0;cursor:pointer;overflow:hidden;background:linear-gradient(135deg,#ff4457,#d61c2c 60%,#a30f1c);box-shadow:0 18px 50px -14px rgba(255,45,63,.75),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);transition:left .8s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 26px 60px -14px rgba(255,45,63,.95),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn:hover::after{left:130%}
+.btn svg{width:20px;height:12px;transition:transform .35s}
+.btn:hover svg{transform:translateX(6px)}
+.btn.sm{padding:13px 24px;font-size:11.5px;border-radius:11px}
 
 /* hero */
-.hero{padding:130px 0 120px;display:grid;grid-template-columns:1fr;position:relative}
-.hero .caps{color:var(--red2);display:flex;align-items:center;gap:16px;margin-bottom:34px}
-.hero .caps::before{content:"";width:44px;height:1px;background:var(--red2)}
-.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(60px,11.5vw,160px);line-height:.95;letter-spacing:-.03em;margin-bottom:44px}
-.hero h1 em{font-style:normal;color:var(--red2)}
-.lead{max-width:430px;color:var(--soft);font-size:17px;margin-bottom:46px}
-.row{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
-.score{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--soft);letter-spacing:.04em}
-.stars{display:flex;gap:3px}
-.stars svg{width:14px;height:14px;fill:var(--red2)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:150px 0 90px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--red2);margin-bottom:30px}
+.eyebrow::before{content:"";width:56px;height:1px;background:linear-gradient(90deg,transparent,var(--red))}
+h1.big{font:800 clamp(56px,19vw,300px)/.82 var(--display);letter-spacing:-.055em;text-transform:uppercase}
+h1.big span{display:block}
+h1.big .a{background:linear-gradient(180deg,#fff 10%,#d8cfd0 55%,#7d7172);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1.big .b{color:transparent;-webkit-text-stroke:2px var(--red);text-shadow:0 0 60px rgba(255,45,63,.45);font-size:.56em;letter-spacing:-.04em;margin-top:.12em}
+.sub{margin:44px 0 46px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;font:600 clamp(18px,2.4vw,28px) var(--display);letter-spacing:.02em}
+.sub i{font-style:normal;color:var(--red)}
+.heroRow{display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+.rate{display:flex;align-items:center;gap:16px;padding:14px 22px;border:1px solid var(--edge);border-radius:14px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:13.5px;color:var(--soft)}
+.stars{display:flex;gap:3px}.stars svg{width:15px;height:15px;fill:#ffb400;filter:drop-shadow(0 0 6px rgba(255,180,0,.5))}
+.rate b{color:var(--ink);font-weight:500;display:block;line-height:1.3}
+.scroll{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10.5px;letter-spacing:.4em;text-transform:uppercase;color:var(--mute)}
+.scroll::after{content:"";width:1px;height:46px;background:linear-gradient(var(--red),transparent);animation:drip 2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marq{overflow:hidden;border-block:1px solid var(--edge);background:rgba(6,4,5,.5);backdrop-filter:blur(10px);padding:26px 0}
+.marq .t{display:flex;width:max-content;animation:m 32s linear infinite;font:800 clamp(44px,6.4vw,92px)/1 var(--display);text-transform:uppercase;letter-spacing:-.03em;white-space:nowrap}
+.marq span{padding:0 34px;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.5)}
+.marq span:nth-child(even){color:var(--red);-webkit-text-stroke:0}
+@keyframes m{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:140px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:64px}
+.head h2{font:800 clamp(30px,9.4vw,104px)/.92 var(--display);letter-spacing:-.045em;text-transform:uppercase;max-width:10ch}
+.head h2 em{font-style:normal;color:var(--red)}
+.head p{max-width:300px;color:var(--soft);font-size:15px}
 
 /* reviews */
-.reviews{border-top:1px solid var(--line);padding:100px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:60px;flex-wrap:wrap}
-.sec-head h2{font:500 clamp(34px,4.6vw,60px)/1.05 var(--serif);letter-spacing:-.02em;max-width:560px}
-.sec-head .caps{color:var(--soft)}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.q{padding:42px 38px 44px 0;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
-.q+.q{padding-left:38px}.q:last-child{border-right:0;padding-right:0}
-.q p{font:400 23px/1.4 var(--serif);letter-spacing:-.01em}
-.q .who{margin-top:auto;display:flex;flex-direction:column;gap:2px;font-size:13px}
-.q .who b{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
-.q .who span{color:var(--mute)}
+.revs{display:grid;grid-template-columns:1.15fr 1fr;gap:20px}
+.rev{position:relative;padding:48px 44px;border:1px solid var(--edge);border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);display:flex;flex-direction:column;gap:34px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s;transform-style:preserve-3d}
+.rev:hover{border-color:rgba(255,45,63,.55)}
+.rev::before{content:"“";position:absolute;top:-30px;right:26px;font:800 240px/1 var(--display);color:rgba(255,45,63,.12)}
+.rev p{font:600 clamp(24px,2.7vw,36px)/1.25 var(--display);letter-spacing:-.02em;position:relative}
+.who{display:flex;align-items:center;gap:16px;margin-top:auto}
+.av{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font:700 16px var(--display);background:linear-gradient(135deg,var(--red),var(--deep))}
+.who b{display:block;font-weight:500;font-size:16px}.who small{color:var(--mute);font-size:13px}
+.col{display:grid;gap:20px}
+.rev.small p{font-size:clamp(20px,2.1vw,27px)}
 
-/* pillars */
-.pillars{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.pillar{padding:46px 30px 50px 0;border-right:1px solid var(--line)}
-.pillar+.pillar{padding-left:30px}.pillar:last-child{border-right:0}
-.pillar i{display:block;font:400 15px var(--serif);font-style:normal;color:var(--red2);letter-spacing:.1em;margin-bottom:34px}
-.pillar b{font:400 24px var(--serif);display:block;margin-bottom:8px}
-.pillar span{color:var(--soft);font-size:14px;display:block;max-width:220px}
+/* promise tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile{padding:34px 28px 38px;border:1px solid var(--edge);border-radius:24px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:transform .4s,border-color .4s,background .4s}
+.tile:hover{transform:translateY(-8px);border-color:rgba(255,45,63,.5);background:rgba(255,45,63,.06)}
+.tile svg{width:40px;height:40px;stroke:var(--red);fill:none;stroke-width:1.5;margin-bottom:54px;stroke-linecap:round;stroke-linejoin:round}
+.tile b{display:block;font:700 22px var(--display);letter-spacing:-.01em;margin-bottom:8px}
+.tile span{color:var(--soft);font-size:14.5px}
 
 /* final */
-.final{padding:130px 0 120px;text-align:center}
-.final h2{font:500 clamp(42px,7.4vw,108px)/1 var(--serif);letter-spacing:-.03em;margin-bottom:48px}
-.final h2 em{font-style:normal;color:var(--red2)}
+.final{text-align:center;padding:160px 0 150px}
+.final h2{font:800 clamp(36px,11vw,190px)/.86 var(--display);letter-spacing:-.055em;text-transform:uppercase;margin-bottom:56px}
+.final h2 span{display:block;background:linear-gradient(180deg,#fff 10%,#9a8e90);-webkit-background-clip:text;background-clip:text;color:transparent}
+.final h2 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--red);text-shadow:0 0 70px rgba(255,45,63,.5)}
 
-footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mute);font-size:12px;line-height:1.8}
-footer .wrap{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
-footer p{max-width:640px}
-footer nav{display:flex;gap:26px;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
-footer nav a:hover{color:#fff}
+footer{border-top:1px solid var(--edge);padding:30px 0 44px;background:rgba(6,4,5,.65);backdrop-filter:blur(12px);color:var(--mute);font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer nav{display:flex;gap:28px;letter-spacing:.18em;text-transform:uppercase;font-size:11px}
+footer a:hover{color:#fff}
 
 /* gate */
-#gate{position:fixed;inset:0;z-index:99;display:none;place-items:center;padding:20px;background:rgba(5,5,5,.96)}
+#gate{position:fixed;inset:0;z-index:99;display:none;place-items:center;padding:20px;background:rgba(6,4,5,.78);backdrop-filter:blur(30px) saturate(130%);-webkit-backdrop-filter:blur(30px) saturate(130%)}
 #gate.on{display:grid}
-.box{width:min(460px,100%);border:1px solid var(--line);background:#0b0b0b;padding:54px 42px;text-align:center}
-.box .mark{font-size:16px;margin-bottom:38px;display:block}
-.box h2{font:400 40px/1.05 var(--serif);margin-bottom:14px}
-.box p{color:var(--soft);font-size:14.5px;margin-bottom:34px}
+.box{width:min(480px,100%);padding:56px 44px 48px;text-align:center;border:1px solid var(--edge);border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));box-shadow:0 60px 140px -30px rgba(255,45,63,.45)}
+.box .mark{display:block;margin-bottom:34px;font-size:15px}
+.box h2{font:800 54px/.95 var(--display);letter-spacing:-.04em;text-transform:uppercase;margin-bottom:16px}
+.box p{color:var(--soft);font-size:15px;margin-bottom:34px}
 .box .btn{width:100%;justify-content:center}
-.box a.no{display:inline-block;margin-top:22px;color:var(--mute);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.box a.no{display:inline-block;margin-top:24px;color:var(--mute);font-size:11px;letter-spacing:.26em;text-transform:uppercase}
 .box a.no:hover{color:#fff}
 
-.rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 
-@media (max-width:860px){
-  .hero{padding:80px 0 80px}
-  .cols{grid-template-columns:1fr}
-  .q,.q+.q{padding:34px 0;border-right:0;border-bottom:1px solid var(--line)}
-  .q:last-child{border-bottom:0}
-  .pillars{grid-template-columns:1fr 1fr}
-  .pillar,.pillar+.pillar{padding:34px 20px 36px 0;border-bottom:1px solid var(--line)}
-  .pillar:nth-child(2n){border-right:0;padding-left:24px}
-  .pillar:nth-child(n+3){border-bottom:0}
-  .reviews{padding:70px 0}.final{padding:90px 0}
-  header.top .caps{display:none}header.top .wrap{justify-content:center}
+@media (max-width:900px){
+  .nav .tag{display:none}.nav{padding:10px 10px 10px 20px}
+  .hero{padding:130px 0 100px}
+  h1.big .b{-webkit-text-stroke-width:1.5px}
+  .revs{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr 1fr}
+  section{padding:90px 0}.final{padding:100px 0}
+  .rev{padding:34px 28px}.scroll{display:none}
+  .tile svg{margin-bottom:34px}
 }
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media (max-width:520px){.mark{font-size:13px;letter-spacing:.2em}.sub{gap:12px;font-size:16px}.eyebrow{letter-spacing:.3em}.eyebrow::before{width:30px}.btn.sm{padding:12px 18px}.tiles{grid-template-columns:1fr}.btn{padding:18px 28px}.heroRow{gap:20px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="vignette"></div><div class="grain"></div>
+
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
   <div class="box">
     <span class="mark">Noir <b>Reserve</b></span>
-    <h2 id="gt">Adults only.</h2>
+    <h2 id="gt">Adults<br>only.</h2>
     <p>This site is intended for adults. Please confirm to continue.</p>
     <button class="btn" id="yes">I am an adult</button><br>
     <a class="no" href="https://www.google.com">Leave</a>
   </div>
 </div>
 
-<header class="top">
-  <div class="wrap">
-    <a href="#" class="mark">Noir <b>Reserve</b></a>
-    <span class="caps">For adults only</span>
-  </div>
-</header>
+<div class="nav">
+  <a href="#" class="mark">Noir <b>Reserve</b></a>
+  <div class="right"><span class="tag">Adults only</span><a class="btn sm" data-cta="nav" href="https://platinumpuff.shop/shop">Enter</a></div>
+</div>
 
-<main class="wrap">
-  <section class="hero">
-    <span class="caps rv">Lab-tested hemp</span>
-    <h1 class="rv">Hemp,<br><em>refined.</em></h1>
-    <p class="lead rv">Clearly dosed, independently tested and delivered in plain packaging. Nothing hidden, nothing to guess.</p>
-    <div class="row rv">
-      <a class="btn" data-cta="hero" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a>
-      <div class="score"><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span>Five-star reviews from verified customers</div>
+<main>
+  <header class="hero wrap">
+    <span class="eyebrow rv">Private collection</span>
+    <h1 class="big rv"><span class="a">Noir</span><span class="b">Reserve</span></h1>
+    <div class="sub rv">Premium <i>/</i> Private <i>/</i> Delivered</div>
+    <div class="heroRow rv">
+      <a class="btn" data-cta="hero" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h19M14 1l5 5-5 5"/></svg></a>
+      <div class="rate"><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span><div><b>Five-star reviews</b>from verified customers</div></div>
+    </div>
+    <div class="scroll">Scroll</div>
+  </header>
+
+  <div class="marq" aria-hidden="true"><div class="t">
+    <span>Premium</span><span>Private</span><span>Discreet</span><span>Tracked</span><span>Premium</span><span>Private</span><span>Discreet</span><span>Tracked</span>
+    <span>Premium</span><span>Private</span><span>Discreet</span><span>Tracked</span><span>Premium</span><span>Private</span><span>Discreet</span><span>Tracked</span>
+  </div></div>
+
+  <section>
+    <div class="wrap">
+      <div class="head rv"><h2>Words from <em>them.</em></h2><p>Real reviews from verified customers.</p></div>
+      <div class="revs">
+        <div class="rev rv" data-tilt>
+          <span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span>
+          <p>The lab report card in the box was a nice touch. Everything arrived sealed and discreet.</p>
+          <div class="who"><div class="av">M</div><div><b>Megan R.</b><small>Verified customer · Austin, TX</small></div></div>
+        </div>
+        <div class="col">
+          <div class="rev small rv" data-tilt>
+            <span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span>
+            <p>Clear dosing, fast delivery and support actually answered when I asked about a return.</p>
+            <div class="who"><div class="av">M</div><div><b>Marcus T.</b><small>Verified customer · Denver, CO</small></div></div>
+          </div>
+          <div class="rev small rv" data-tilt>
+            <span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span>
+            <p>The packaging is genuinely plain. Exactly what I wanted.</p>
+            <div class="who"><div class="av">A</div><div><b>Alicia V.</b><small>Verified customer · Portland, OR</small></div></div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="reviews">
-    <div class="sec-head rv"><h2>In their words.</h2><span class="caps">Verified customers</span></div>
-    <div class="cols">
-      <div class="q rv"><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p>“The lab report card in the box was a nice touch. Everything arrived sealed and discreet.”</p><div class="who"><b>Megan R.</b><span>Austin, TX</span></div></div>
-      <div class="q rv"><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p>“Clear dosing, fast delivery and support actually answered when I asked about a return.”</p><div class="who"><b>Marcus T.</b><span>Denver, CO</span></div></div>
-      <div class="q rv"><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p>“The THCA cart is smooth and the packaging is genuinely plain. Exactly what I wanted.”</p><div class="who"><b>Alicia V.</b><span>Portland, OR</span></div></div>
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head rv"><h2>The <em>standard.</em></h2><p>Four things you can count on, every order.</p></div>
+      <div class="tiles">
+        <div class="tile rv"><svg viewBox="0 0 40 40"><path d="M20 4l13 5v9c0 8-5.5 14.5-13 18C12.5 32.5 7 26 7 18V9z"/><path d="M14 20l5 5 8-9"/></svg><b>Quality checked</b><span>Tested and verified before it ships.</span></div>
+        <div class="tile rv"><svg viewBox="0 0 40 40"><rect x="6" y="8" width="28" height="24" rx="3"/><path d="M12 16h16M12 22h16M12 28h8"/></svg><b>Honest labels</b><span>Everything listed plainly. No guesswork.</span></div>
+        <div class="tile rv"><svg viewBox="0 0 40 40"><path d="M6 14l14-8 14 8v14l-14 8-14-8z"/><path d="M6 14l14 8 14-8M20 22v14"/></svg><b>Plain packaging</b><span>Unmarked and sealed, nothing on show.</span></div>
+        <div class="tile rv"><svg viewBox="0 0 40 40"><path d="M4 12h20v16H4zM24 17h7l5 5v6H24"/><circle cx="12" cy="30" r="3"/><circle cx="29" cy="30" r="3"/></svg><b>Tracked delivery</b><span>Follow your order all the way to your door.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="pillars rv">
-    <div class="pillar"><i>01</i><b>Lab tested</b><span>Independent testing on every batch.</span></div>
-    <div class="pillar"><i>02</i><b>Clear dosing</b><span>Honest potency, listed plainly.</span></div>
-    <div class="pillar"><i>03</i><b>Discreet</b><span>Plain, unmarked packaging.</span></div>
-    <div class="pillar"><i>04</i><b>Tracked</b><span>Follow every order to your door.</span></div>
-  </section>
-
-  <section class="final">
-    <h2 class="rv">Experience the <em>difference.</em></h2>
-    <a class="btn rv" data-cta="final" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a>
+  <section class="final wrap">
+    <h2 class="rv"><span>Step</span><em>inside.</em></h2>
+    <a class="btn rv" data-cta="final" href="https://platinumpuff.shop/shop">Enter the shop <svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h19M14 1l5 5-5 5"/></svg></a>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>© <span id="yr"></span> Noir Reserve. For adults only. These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure or prevent any disease. Keep out of reach of children and pets.</p>
+    <span>© <span id="yr"></span> Noir Reserve. For adults only. Keep out of reach of children and pets.</span>
     <nav><a href="https://platinumpuff.shop/pages/terms">Terms</a><a href="https://platinumpuff.shop/pages/privacy">Privacy</a><a href="https://platinumpuff.shop/contact">Contact</a></nav>
   </div>
 </footer>
 
 <script>
+// ---------- flowing smoke (WebGL) ----------
+(function(){
+  const c=document.getElementById('fx');
+  const gl=c.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'});
+  if(!gl||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const fs=`precision mediump float;
+  uniform vec2 r;uniform float t;uniform vec2 m;
+  float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+    return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+  float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.02+vec2(1.7,9.2);a*=.5;}return v;}
+  void main(){
+    vec2 p=(gl_FragCoord.xy-.5*r.xy)/r.y;
+    vec2 mp=(m-.5*r.xy)/r.y;
+    float tt=t*.07;
+    vec2 q=vec2(fbm(p*1.6+tt),fbm(p*1.6+vec2(5.2,1.3)-tt));
+    vec2 w=vec2(fbm(p*1.6+3.*q+vec2(1.7,9.2)+tt*1.4),fbm(p*1.6+3.*q+vec2(8.3,2.8)-tt*1.2));
+    float f=fbm(p*1.4+3.4*w);
+    float d=length(p-mp);float glow=exp(-d*3.2);
+    f+=glow*.35;
+    float s=smoothstep(.28,.95,f);
+    vec3 col=vec3(.024,.016,.02);
+    col=mix(col,vec3(.34,.03,.06),s);
+    col=mix(col,vec3(.95,.12,.2),smoothstep(.72,1.15,f)*.9);
+    col+=vec3(.5,.04,.08)*glow*.3;
+    col*=smoothstep(1.35,.1,length(p*vec2(.8,1.0)));
+    gl_FragColor=vec4(col,1.);
+  }`;
+  function sh(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return;
+  gl.useProgram(pr);
+  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+  const U={r:gl.getUniformLocation(pr,'r'),t:gl.getUniformLocation(pr,'t'),m:gl.getUniformLocation(pr,'m')};
+  const SCALE=.7; let W,H,mx=0,my=0,tx=0,ty=0,run=true;
+  function size(){const d=Math.min(devicePixelRatio||1,2)*SCALE;W=c.width=Math.floor(innerWidth*d);H=c.height=Math.floor(innerHeight*d);gl.viewport(0,0,W,H);tx=mx=W*.6;ty=my=H*.6}
+  size();addEventListener('resize',size);
+  addEventListener('pointermove',e=>{const d=W/innerWidth;tx=e.clientX*d;ty=(innerHeight-e.clientY)*d},{passive:true});
+  document.addEventListener('visibilitychange',()=>{run=!document.hidden;if(run)requestAnimationFrame(frame)});
+  const t0=performance.now();
+  function frame(now){if(!run)return;mx+=(tx-mx)*.06;my+=(ty-my)*.06;
+    gl.uniform2f(U.r,W,H);gl.uniform1f(U.t,(now-t0)/1000+20);gl.uniform2f(U.m,mx,my);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);requestAnimationFrame(frame)}
+  requestAnimationFrame(frame);
+  window.__fx=true;
+})();
+
+// ---------- age gate ----------
 const gate=document.getElementById('gate');
 try{if(localStorage.getItem('nr_adult')!=='1'){gate.classList.add('on');document.body.style.overflow='hidden'}}catch(e){}
 document.getElementById('yes').onclick=()=>{try{localStorage.setItem('nr_adult','1')}catch(e){};gate.classList.remove('on');document.body.style.overflow=''};
+
+// ---------- pixel events ----------
 document.addEventListener('click',e=>{const a=e.target.closest('[data-cta]');if(a&&typeof fbq==='function')fbq('trackCustom','ShopClick',{button:a.dataset.cta})});
+
+// ---------- reveal + tilt ----------
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('[data-tilt]').forEach(el=>{
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transition='border-color .4s';el.style.transform=`perspective(1000px) rotateY(${x*5}deg) rotateX(${-y*5}deg) translateY(-4px)`});
+  el.addEventListener('pointerleave',()=>{el.style.transition='transform .6s cubic-bezier(.2,.8,.2,1),border-color .4s';el.style.transform=''});
+});
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
